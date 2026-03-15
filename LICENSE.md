@@ -1,0 +1,11 @@
+index.html
+viande.jpg
+pates.jpg
+plat.jpg
+vin.jpg
+terrasse.jpg
+billard.jpg
+carte.jpg
+service.jpg
+cocktails.jpg
+canard.jpg
